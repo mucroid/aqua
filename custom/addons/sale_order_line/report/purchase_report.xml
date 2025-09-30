@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <template id="stock_delivery_report_temp_id" inherit_id="stock.report_delivery_document">
+            <xpath expr="//t[1]" position="replace">
+                <t t-call="web.html_container">
+                    <t t-call="web.external_layout">
+                        <t t-set="o" t-value="o.with_context(lang=o._get_report_lang())"/>
+                        <t t-set="partner"
+                           t-value="o.partner_id or (o.move_ids and o.move_ids[0].partner_id) or False"/>
+
+                        <t t-set="address">
+                            <div name="div_outgoing_address">
+                                <div name="outgoing_delivery_address"
+                                     t-if="o.should_print_delivery_address()">
+                                    <span>
+                                        <strong>Delivery Address:</strong>
+                                    </span>
+                                    <div t-field="o.move_ids[0].partner_id"
+                                         t-options='{"widget": "contact", "fields": ["address", "name", "phone"], "no_marker": True, "phone_icons": True}'/>
+                                </div>
+                                <div name="outgoing_warehouse_address"
+                                     t-elif="o.picking_type_id.code != 'internal' and o.picking_type_id.warehouse_id.partner_id">
+                                    <span>
+                                        <strong>Warehouse Address:</strong>
+                                    </span>
+                                    <div t-field="o.picking_type_id.warehouse_id.partner_id"
+                                         t-options='{"widget": "contact", "fields": ["address", "name", "phone"], "no_marker": True, "phone_icons": True}'/>
+                                </div>
+                            </div>
+                        </t>
+                        <t t-set="information_block">
+                            <div class="row">
+                                <div class="col-7" name="div_incoming_address">
+                                    <t t-set="show_partner" t-value="False"/>
+                                    <div name="vendor_address" t-if="o.picking_type_id.code=='incoming' and partner">
+                                        <span>
+                                            <strong>Vendor Address:</strong>
+                                        </span>
+                                        <t t-set="show_partner" t-value="True"/>
+                                    </div>
+                                    <div name="customer_address"
+                                         t-if="o.picking_type_id.code=='outgoing' and partner and partner != partner.commercial_partner_id">
+                                        <span>
+                                            <strong>Customer Address:</strong>
+                                        </span>
+                                        <t t-set="show_partner" t-value="True"/>
+                                    </div>
+                                    <div t-if="show_partner" name="partner_header">
+                                        <div t-field="partner.commercial_partner_id"
+                                             t-options='{"widget": "contact", "fields": ["address", "name", "phone", "vat"], "no_marker": True, "phone_icons": True}'/>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                        <div class="page">
+                            <h2>
+                                <span t-field="o.name"/>
+                            </h2>
+
+                            <div class="row mt32 mb32">
+                                <div t-if="o.origin" class="col-auto" name="div_origin">
+                                    <strong>Order:</strong>
+                                    <p t-field="o.origin"/>
+                                </div>
+                                <div t-if="o.state" class="col-auto" name="div_sched_date">
+                                    <strong>Shipping Date:</strong>
+                                    <t t-if="o.state == 'done'">
+                                        <p t-field="o.date_done"/>
+                                    </t>
+                                    <t t-if="o.state != 'done'">
+                                        <p t-field="o.scheduled_date"/>
+                                    </t>
+                                </div>
+                            </div>
+
+                            <!-- DRAFT STATE TABLE -->
+                            <table class="table table-sm" t-if="o.state!='done'" name="stock_move_table">
+                                <thead>
+                                    <tr>
+                                        <th>
+                                            <strong>Description</strong>
+                                        </th>
+                                        <th class="text-center">
+                                            <strong>Length</strong>
+                                        </th>
+                                        <th class="text-center">
+                                            <strong>Ordered</strong>
+                                        </th>
+                                        <th class="text-center">
+                                            <strong>Delivered</strong>
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <t t-set="lines" t-value="o.move_ids.filtered(lambda x: x.product_uom_qty)"/>
+                                    <tr t-foreach="lines" t-as="move">
+                                        <td>
+                                            <span t-field="move.product_id"/>
+                                            <p t-if="move.description_picking and move.description_picking != move.product_id.name and move.description_picking != move.product_id.display_name">
+                                                <span t-field="move.description_picking"/>
+                                            </p>
+                                        </td>
+                                        <!-- 🎯 Corrected Length Field -->
+                                        <td class="text-center">
+                                            <span t-if="move.sale_line_id" t-field="move.sale_line_id.length"/>
+                                        </td>
+                                        <td class="text-end">
+                                            <span t-field="move.product_uom_qty"/>
+                                            <span t-field="move.product_uom" groups="uom.group_uom"/>
+                                        </td>
+                                        <td>
+                                            <span t-field="move.quantity_done"/>
+                                            <span t-field="move.product_uom"/>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <!-- DONE STATE TABLE -->
+                            <table class="table table-sm mt48" t-if="o.move_line_ids and o.state=='done'"
+                                   name="stock_move_line_table">
+                                <t t-set="has_serial_number" t-value="o.move_line_ids.mapped('lot_id')"
+                                   groups="stock.group_lot_on_delivery_slip"/>
+                                <thead>
+                                    <tr>
+                                        <th>
+                                            <strong>Description</strong>
+                                        </th>
+                                        <th class="text-center">
+                                            <strong>Length</strong>
+                                        </th>
+                                        <t t-if="has_serial_number">
+                                            <th>Lot/Serial Number</th>
+                                        </t>
+                                        <th class="text-center" t-if="not has_serial_number">
+                                            <strong>Ordered</strong>
+                                        </th>
+                                        <th class="text-center">
+                                            <strong>Delivered</strong>
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <t t-set="lines" t-value="o.move_ids.filtered(lambda x: x.product_uom_qty)"/>
+                                    <tr t-foreach="lines" t-as="move">
+                                        <td>
+                                            <span t-field="move.product_id"/>
+                                            <p t-if="move.description_picking and move.description_picking != move.product_id.name and move.description_picking != move.product_id.display_name">
+                                                <span t-field="move.description_picking"/>
+                                            </p>
+                                        </td>
+                                        <!-- 🎯 Corrected Length Field -->
+                                        <td class="text-center">
+                                            <span t-if="move.sale_line_id" t-field="move.sale_line_id.length"/>
+                                        </td>
+                                        <td class="text-end">
+                                            <span t-field="move.product_uom_qty"/>
+                                            <span t-field="move.product_uom" groups="uom.group_uom"/>
+                                        </td>
+                                        <td>
+                                            <span t-field="move.quantity_done"/>
+                                            <span t-field="move.product_uom"/>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+
+                            <!-- BACKORDER SECTION -->
+                            <t t-set="backorders"
+                               t-value="o.backorder_ids.filtered(lambda x: x.state not in ('done', 'cancel'))"/>
+                            <t t-if="o.backorder_ids and backorders">
+                                <p class="mt-5">
+                                    <span>Remaining quantities not yet delivered:</span>
+                                </p>
+                                <table class="table table-sm" name="stock_backorder_table" style="table-layout: fixed;">
+                                    <thead>
+                                        <tr>
+                                            <th>
+                                                <strong>Product</strong>
+                                            </th>
+                                            <th/>
+                                            <th class="text-center">
+                                                <strong>Quantity</strong>
+                                            </th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <t t-foreach="backorders" t-as="backorder">
+                                            <t t-set="bo_lines"
+                                               t-value="backorder.move_ids.filtered(lambda x: x.product_uom_qty)"/>
+                                            <tr t-foreach="bo_lines" t-as="bo_line">
+                                                <td class="w-auto">
+                                                    <span t-field="bo_line.product_id"/>
+                                                    <p t-if="bo_line.description_picking != bo_line.product_id.name and bo_line.description_picking != bo_line.product_id.display_name">
+                                                        <span t-field="bo_line.description_picking"/>
+                                                    </p>
+                                                </td>
+                                                <td/>
+                                                <td class="text-center w-auto">
+                                                    <span t-field="bo_line.product_uom_qty"/>
+                                                    <span t-field="bo_line.product_uom"/>
+                                                </td>
+                                            </tr>
+                                        </t>
+                                    </tbody>
+                                </table>
+                            </t>
+
+                            <!-- SIGNATURE -->
+                            <div t-if="o.signature" class="mt32 ml64 mr4" name="signature">
+                                <div class="offset-8">
+                                    <strong>Signature</strong>
+                                </div>
+                                <div class="offset-8">
+                                    <img t-att-src="image_data_uri(o.signature)"
+                                         style="max-height: 4cm; max-width: 8cm;"/>
+                                </div>
+                                <div class="offset-8 text-center">
+                                    <p t-field="o.partner_id.name"/>
+                                </div>
+                            </div>
+                        </div>
+
+                    </t>
+                </t>
+            </xpath>
+        </template>
+
+    </data>
+</odoo>

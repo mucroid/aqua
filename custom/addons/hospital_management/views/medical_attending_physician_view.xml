@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="medical_attending_form_view" model="ir.ui.view">
+        <field name="name">medical.attending.form.view</field>
+        <field name="model">attending.physician</field>
+        <field name="arch" type="xml">
+            <form string="Attending Physician">
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button class="oe_stat_button" name="action_open_appointments" type="object" icon="fa-bars">
+                            <div class="o_stat_info">
+                                <span class="o_stat_text">Appointments</span>
+                            </div>
+                        </button>
+                    </div>
+
+                    <group>
+                        <group>
+                            <field name="partner_id" context="{'default_is_doctor': 1, 'search_default_is_doctor': 1}"/>
+                            <field name="institution_partner_id"
+                                   context="{'default_is_institution': 1, 'search_default_is_institution': 1}"/>
+                        </group>
+                        <group>
+                            <field name="speciality_id"/>
+                            <field name="code"/>
+                        </group>
+                    </group>
+                    <group string="Extra Information"/>
+                    <field name="info"/>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="medical_attending_search_view" model="ir.ui.view">
+        <field name="name">medical.attending.search.view</field>
+        <field name="model">attending.physician</field>
+        <field name="arch" type="xml">
+            <search string="Search Attending Physician">
+                <separator orientation="vertical"/>
+                <field name="partner_id" select="1"/>
+                <field name="code" select="1"/>
+                <field name="institution_partner_id" select="1"/>
+                <newline/>
+                <group expand="1" string="Group By">
+                    <filter string="Doctor" name='by_user' context="{'group_by':'partner_id'}"/>
+                    <filter string="Institution" name='by_institution' context="{'group_by':'institution_partner_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="medical_attending_tree_view" model="ir.ui.view">
+        <field name="name">medical.attending.tree.view</field>
+        <field name="model">attending.physician</field>
+        <field name="arch" type="xml">
+            <tree string="Attending Physician Information">
+                <field name="partner_id"/>
+                <field name="code"/>
+                <field name="institution_partner_id"/>
+                <field name="speciality_id"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="action_medical_attending" model="ir.actions.act_window">
+        <field name="name">Attending Physicians</field>
+        <field name="type">ir.actions.act_window</field>
+        <field name="res_model">attending.physician</field>
+        <field name="binding_view_types">form</field>
+        <field name="view_mode">tree,form</field>
+    </record>
+
+
+    <menuitem id="menu_medical_attending"
+              parent="menu_physician"
+              action="action_medical_attending"
+              sequence="100"/>
+
+</odoo>

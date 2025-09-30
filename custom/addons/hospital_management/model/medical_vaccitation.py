@@ -1,0 +1,30 @@
+# -*- coding: utf-8 -*-
+# Part of BrowseInfo. See LICENSE file for full copyright and licensing details.
+
+from odoo import api, fields, models, _
+from odoo.exceptions import ValidationError
+
+
+class medical_vaccination(models.Model):
+    _name = 'medical.vaccination'
+    _description = "Medical Vaccination"
+
+    vaccine_product_id = fields.Many2one('product.product', string='Name', required=True)
+    institution_partner_id = fields.Many2one('res.partner', domain=[('is_institution', '=', True)],
+                                             string='Institution', required=True)
+    next_dose_date = fields.Datetime(string='Next Dose')
+    vaccine_expiration_date = fields.Datetime(string='Expiration Date', required=True)
+    observations = fields.Char(string='Observations')
+    dose = fields.Integer(string='Dose Number', required=True)
+    date = fields.Datetime(string='Date', required=True)
+    vaccine_lot = fields.Char(string='Lot Number')
+    new_born_id = fields.Many2one('medical.newborn', string="Newborn")
+    medical_patient_vaccines_id = fields.Many2one('medical.patient', string='Vaccination')
+
+    @api.constrains('date', 'next_dose_date', 'vaccine_expiration_date')
+    def check_dates(self):
+        for rec in self:
+            if rec.date > rec.vaccine_expiration_date:
+                raise ValidationError(_('Medical Vaccination \nExpiration date must be grater then Start Date'))
+            if rec.vaccine_expiration_date > rec.next_dose_date:
+                raise ValidationError(_('Medical Vaccination \nNext Dose date must be grater then Expiration Date'))

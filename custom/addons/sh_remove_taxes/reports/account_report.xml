@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<!-- Customer Invoice / Vendor Bills-->
+
+    <template id="sh_remove_taxes_customer_invoice_report" inherit_id="account.report_invoice_document">
+        <!-- Table Header -->
+        <xpath expr="//table[hasclass('o_main_table')]/thead/tr//th[5]" position="attributes">
+            <attribute name="t-if">not o.invoices_replace_taxes</attribute>
+        </xpath>
+
+        <!-- Table Data -->
+        <xpath expr="//table[hasclass('o_main_table')]/tbody//tr/t//td[5]" position="attributes">
+            <attribute name="t-if">not o.invoices_replace_taxes</attribute>
+        </xpath>
+
+        <xpath expr="//div[hasclass('clearfix')]" position="attributes">
+            <attribute name="class" add="d-none" separator=" "/>
+        </xpath>
+
+        <xpath expr="//table" position="after">
+            <div class="clearfix">
+                <div id="total" class="row">
+                    <div t-attf-class="#{'col-6' if report_type != 'html' else 'col-sm-7 col-md-6'} ml-auto">
+                        <table class="table table-sm" style="page-break-inside: avoid;">
+
+                            <!--Tax totals-->
+                            <t t-set="tax_totals" t-value="o.tax_totals"/>
+                            <t t-if = "not o.invoices_replace_taxes">
+                                <t t-call="account.document_tax_totals"/>
+                            </t>
+                            <t t-else = "">
+                                <t t-call="sh_remove_taxes.sh_document_tax_totals"/>
+                            </t>
+                            <!--Payments-->
+                            <t t-if="print_with_payments">
+                                <t t-if="o.payment_state != 'invoicing_legacy'">
+                                    <t t-set="payments_vals" t-value="o.sudo().invoice_payments_widget and o.sudo().invoice_payments_widget['content'] or []"/>
+                                    <t t-foreach="payments_vals" t-as="payment_vals">
+                                        <tr>
+                                            <td>
+                                                <i class="oe_form_field text-right oe_payment_label">Paid on <t t-esc="payment_vals['date']" t-options='{"widget": "date"}'/></i>
+                                            </td>
+                                            <td class="text-right">
+                                                <span t-esc="payment_vals['amount']" t-options='{"widget": "monetary", "display_currency": o.currency_id}'/>
+                                            </td>
+                                        </tr>
+                                    </t>
+                                    <t t-if="len(payments_vals) > 0">
+                                        <tr class="border-black">
+                                            <td><strong>Amount Due</strong></td>
+                                            <td class="text-right">
+                                                <span t-field="o.amount_residual"/>
+                                            </td>
+                                        </tr>
+                                    </t>
+                                </t>
+                            </t>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </xpath>
+    </template>
+</odoo>

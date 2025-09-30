@@ -1,0 +1,1877 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sdc_maintenance
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 13.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2020-04-26 01:52+0000\n"
+"PO-Revision-Date: 2020-04-26 21:49+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+"Language: es\n"
+"X-Generator: Poedit 2.3\n"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "#Hours"
+msgstr "#Horas"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.error_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.succes_page
+msgid "&amp;times;"
+msgstr ""
+
+#. module: sdc_maintenance
+#: model:ir.actions.report,print_report_name:sdc_maintenance.cm_report
+msgid "'CM - %s' %(object.name)"
+msgstr "‘MC - %s’ %(object.name)"
+
+#. module: sdc_maintenance
+#: model:ir.actions.report,print_report_name:sdc_maintenance.equipment_report
+msgid "'EQUIP - %s' %(object.name)"
+msgstr "‘EQUIP - %s’ %(object.name)"
+
+#. module: sdc_maintenance
+#: model:ir.actions.report,print_report_name:sdc_maintenance.intervention_report
+msgid "'INTERV - %s' %(object.name)"
+msgstr "‘INTERV - %s’ %(object.name)"
+
+#. module: sdc_maintenance
+#: model:ir.actions.report,print_report_name:sdc_maintenance.pm_report
+msgid "'PM - %s' %(object.name)"
+msgstr "‘MP - %s’ %(object.name)"
+
+#. module: sdc_maintenance
+#: model:ir.actions.report,print_report_name:sdc_maintenance.wo_report
+msgid "'WO - %s' %(object.name)"
+msgstr "‘OT - %s’ %(object.name)"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "-- Select category --"
+msgstr "— Selecciona una categoría —"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "-- Select equipment --"
+msgstr "- Seleccionar equipo -"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "-- Select equipment state --"
+msgstr "- Seleccione el estado del equipo -"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "-- Select failure --"
+msgstr "- Seleccionar fallo -"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "-- Select partner --"
+msgstr "- Seleccionar cliente -"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "-- Select priority --"
+msgstr "- Seleccionar prioridad -"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "-- Select type --"
+msgstr "— Seleccione tipo —"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_work_order_view_kanban
+msgid "<b>Category:</b>"
+msgstr "<b> Categoría: </b>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_intervention_view_kanban
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_work_order_view_kanban
+msgid "<b>Request to:</b>"
+msgstr "<b> Solicitud para: </b>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_intervention_view_kanban
+msgid "<b>Type:</b>"
+msgstr "<b> Tipo: </b>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+msgid ""
+"<br/>\n"
+"\t\t\t\t\t<strong>Description: </strong>"
+msgstr ""
+"<br/>\n"
+"\t\t\t\t\t<strong>Descripción: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+msgid "<strong>Brand : </strong>"
+msgstr "<strong> Marca: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.cm_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "<strong>Category : </strong>"
+msgstr "<strong> Categoría: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+msgid "<strong>Category: </strong>"
+msgstr "<strong> Categoría: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.cm_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "<strong>Customer: </strong>"
+msgstr "<strong> Cliente: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.cm_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "<strong>Date : </strong>"
+msgstr "<strong> Fecha: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.cm_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "<strong>Equipment : </strong>"
+msgstr "<strong> Equipo: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.cm_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "<strong>Equipment status : </strong>"
+msgstr "<strong> Estado del equipo: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+msgid "<strong>Equipment status: </strong>"
+msgstr "<strong> Estado del equipo: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+msgid "<strong>Interval: </strong>"
+msgstr "<strong> Intervalo: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "<strong>Intervention type : </strong>"
+msgstr "<strong> Tipo de intervención: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+msgid "<strong>Model : </strong>"
+msgstr "<strong> Modelo: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+msgid "<strong>Next maintenance : </strong>"
+msgstr "<strong> Próximo mantenimiento: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+msgid "<strong>Previous maintenance : </strong>"
+msgstr "<strong> Mantenimiento anterior: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.cm_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "<strong>Priority : </strong>"
+msgstr "<strong> Prioridad: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+msgid "<strong>Remaining days : </strong>"
+msgstr "<strong> Días restantes: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+msgid "<strong>Responsible : </strong>"
+msgstr "<strong> Responsable: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+msgid "<strong>Security instruction: </strong>"
+msgstr "<strong> Instrucciones de seguridad: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+msgid "<strong>Start date : </strong>"
+msgstr "<strong> Fecha de inicio: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+msgid "<strong>Status : </strong>"
+msgstr "<strong> Estado: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.cm_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+msgid "<strong>Team : </strong>"
+msgstr "<strong> Equipo: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.cm_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "<strong>Technician : </strong>"
+msgstr "<strong> Técnica: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+msgid "<strong>Unit : </strong>"
+msgstr "<strong> Unidad: </strong>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+msgid "<strong>Warranty deadline : </strong>"
+msgstr "<strong> Fecha límite de garantía: </strong>"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__message_needaction
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__message_needaction
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__message_needaction
+msgid "Action Needed"
+msgstr "Accion necesaria"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_answer_history__name
+msgid "Action to perform"
+msgstr "Acción a realizar"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist__active
+msgid "Active"
+msgstr "Activa"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__activity_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__activity_ids
+msgid "Activities"
+msgstr "Ocupaciones"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__activity_exception_decoration
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Decoración de excepción de actividad"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__activity_state
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__activity_state
+msgid "Activity State"
+msgstr "Estado de actividad"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__history_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__history_ids
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_incident-view
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_intervention_form
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "Affected resources"
+msgstr "Recursos afectados"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_request__days_warn_period
+msgid "Alert date"
+msgstr "Fecha de alerta"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_maintenance_answer_history
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__answers_ids
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_checklist_maintenance_form
+msgid "Answers"
+msgstr "Respuestas"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__message_attachment_count
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__message_attachment_count
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__message_attachment_count
+msgid "Attachment Count"
+msgstr "Cuenta de archivos adjuntos"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.error_page
+msgid "Attention!"
+msgstr "¡Atención!"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__kanban_state__blocked
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_order__kanban_state__blocked
+msgid "Blocked"
+msgstr "Obstruida"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_request_view_graph
+msgid "Bon de travail"
+msgstr "Buen trabajo"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_equipment__cm_count
+#: model:website.menu,name:sdc_maintenance.menu_sdc_cm
+msgid "CM"
+msgstr "MC"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.cm_report_page
+msgid "CM#"
+msgstr "MC#"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__state__cancel
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_order__state__cancel
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.ao_incident_search
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_incident-view
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_intervention_form
+msgid "Cancel"
+msgstr "Cancelar"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_interv_search
+msgid "Canceled"
+msgstr "Cancelada"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist__equipment_type
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__category_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__category_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__category_id
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.ao_incident_search
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_interv_search
+msgid "Category"
+msgstr "Categoría"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "Category:"
+msgstr "Categoría:"
+
+#. module: sdc_maintenance
+#: model:ir.ui.menu,name:sdc_maintenance.menu_maintenance_checklist_history
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_checklist_maintenance_tree
+msgid "Checklist"
+msgstr "Lista de Verificación"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_maintenance_checklist_history
+msgid "Checklist History"
+msgstr "Historial de lista de verificación"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__type_re__re
+msgid "Claim"
+msgstr "Reclamación"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__reclamation
+msgid "Claim Object "
+msgstr "Reclamar objeto"
+
+#. module: sdc_maintenance
+#: model_terms:ir.actions.act_window,help:sdc_maintenance.hr_equipment_request_action_cm
+#: model_terms:ir.actions.act_window,help:sdc_maintenance.hr_equipment_request_action_pm
+msgid "Click to add a new maintenance request."
+msgstr "Haga clic para agregar una nueva solicitud de mantenimiento."
+
+#. module: sdc_maintenance
+#: model_terms:ir.actions.act_window,help:sdc_maintenance.product_template_action_all_spare_part
+msgid "Click to define a new spare part."
+msgstr "Haga clic para definir una nueva pieza de repuesto."
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_intervention_type__code
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_critical__code
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_failure__code
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_piece__code
+msgid "Code"
+msgstr "Código"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__color
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__color
+msgid "Color Index"
+msgstr "Indice de color"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_res_config_settings
+msgid "Config Settings"
+msgstr "Configuraciones de configuración"
+
+#. module: sdc_maintenance
+#: model:ir.actions.act_window,name:sdc_maintenance.maintenance_action_sale_config_settings
+#: model:ir.ui.menu,name:sdc_maintenance.menu_maintenance_config
+msgid "Configuration"
+msgstr "Configuración"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_checklist_maintenance_form
+msgid "Confirm"
+msgstr "confirmar"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_checklist_history__state__confirmed
+msgid "Confirmed"
+msgstr "confirmada"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_res_partner
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__contact
+msgid "Contact"
+msgstr "contacto"
+
+#. module: sdc_maintenance
+#: model:ir.actions.act_window,name:sdc_maintenance.maintenance_action_view_checklist_config
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_answer_history__checklist_history_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__checklist_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__maintenance_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_question__checklist_id
+#: model:ir.ui.menu,name:sdc_maintenance.maintenance_action_view_checklis_id
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_checklist_cm_tree
+msgid "Control list"
+msgstr "lista de control"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.cm_page
+msgid "Corrective Maintenance List"
+msgstr "Lista de mantenimiento correctivo"
+
+#. module: sdc_maintenance
+#: model:ir.actions.report,name:sdc_maintenance.cm_report
+msgid "Corrective maintenance"
+msgstr "Mantenimiento correctivo"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_intervention_type__create_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_answer_history__create_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist__create_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__create_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_critical__create_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_failure__create_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_history__create_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__create_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__create_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_piece__create_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_question__create_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_zone__create_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_piece__create_uid
+msgid "Created by"
+msgstr "Creado por"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_intervention_type__create_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_answer_history__create_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist__create_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__create_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_critical__create_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_failure__create_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_history__create_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__create_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__create_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_piece__create_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_question__create_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_zone__create_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_piece__create_date
+msgid "Created on"
+msgstr "Creado en"
+
+#. module: sdc_maintenance
+#: model:ir.actions.act_window,name:sdc_maintenance.action_view_critical
+msgid "Criticality type"
+msgstr "Tipo de criticidad"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__partner
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__partner_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_request__partner_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_res_partner__customer
+#: model:ir.model.fields,field_description:sdc_maintenance.field_res_users__customer
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.ao_incident_search
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_interv_search
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_request_inherit_filter
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_omaint_res_partner_filter
+msgid "Customer"
+msgstr "Cliente"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__date
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.cm_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "Date"
+msgstr "Fecha"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_history__date
+msgid "Date + Hour"
+msgstr "Fecha + Hora"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__date
+msgid "Date de l’OT"
+msgstr "Fecha de WO"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_request__meter__days
+msgid "Day"
+msgstr "Día"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_page
+msgid "Days left"
+msgstr "Días restantes"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_incident-view
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_intervention_form
+msgid "Defective spare parts"
+msgstr "Piezas de repuesto defectuosas"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_intervention_view_kanban
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_work_order_view_kanban
+msgid "Delete"
+msgstr "Eliminar"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_intervention_type__description
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist__description
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_critical__description
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_failure__description
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_history__description
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__reclamation
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_piece__description
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_zone__description
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_chicklist_cm_form
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_intervention_form
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_line_form
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "Description"
+msgstr "Descripción"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "Description:"
+msgstr "Descripción:"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_answer_history__detail
+msgid "Detail"
+msgstr "detalle"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_intervention_type__display_name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_answer_history__display_name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist__display_name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__display_name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_critical__display_name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_failure__display_name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_history__display_name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__display_name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__display_name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_piece__display_name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_question__display_name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_zone__display_name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_piece__display_name
+msgid "Display Name"
+msgstr "Nombre para mostrar"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_answer_history__answer__done
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_checklist_history__state__done
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__state__done
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_order__state__done
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.ao_incident_search
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_interv_search
+msgid "Done"
+msgstr "Hecho"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_checklist_history__state__draft
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_order__state__draft
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_checklist_maintenance_form
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_intervention_form
+msgid "Draft"
+msgstr "Sequía"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_history__hours
+msgid "Duration"
+msgstr "Duración"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_incident-view
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_intervention_form
+msgid "Durée"
+msgstr "Duración"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+msgid "EQUIP#"
+msgstr "EQUIP#"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_intervention_view_kanban
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_work_order_view_kanban
+msgid "Edit..."
+msgstr "Editar…"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__date_end
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_equipment__deadlinegar
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__date_end
+msgid "End date"
+msgstr "Fecha final"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_request_inherit_from
+msgid "Envoyer par email"
+msgstr "Enviar por email"
+
+#. module: sdc_maintenance
+#: model:ir.actions.report,name:sdc_maintenance.equipment_report
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__equipment_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__equipment_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_request__equipment_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_piece__piece_id_equi
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.ao_incident_search
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.cm_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_interv_search
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_page
+msgid "Equipment"
+msgstr "Equipo"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__state_machine
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_interv_search
+msgid "Equipment state"
+msgstr "Estado del equipo"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "Equipment state:"
+msgstr "Estado del equipo:"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_request_inherit_filter
+msgid "Equipment status"
+msgstr "Estado del equipo"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "Equipment:"
+msgstr "Equipo"
+
+#. module: sdc_maintenance
+#: model:ir.ui.menu,name:sdc_maintenance.menu_equipement_inh
+msgid "Equipments"
+msgstr "Equipos"
+
+#. module: sdc_maintenance
+#: model:ir.actions.act_window,name:sdc_maintenance.open_view_failure_new
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__failure_type
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__failure_type
+#: model:ir.ui.menu,name:sdc_maintenance.menu_maintenance_failure_type
+msgid "Failure type"
+msgstr "Tipo de falla"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "Failure type:"
+msgstr "Tipo de falla"
+
+#. module: sdc_maintenance
+#: model:ir.ui.menu,name:sdc_maintenance.menu_maintenance_checklist_all
+msgid "Fill maintenance list"
+msgstr "Lista de mantenimiento correctivo"
+
+#. module: sdc_maintenance
+#: model_terms:ir.actions.act_window,help:sdc_maintenance.hr_equipment_request_action_cm
+#: model_terms:ir.actions.act_window,help:sdc_maintenance.hr_equipment_request_action_pm
+msgid "Follow the process of the request and communicate with the collaborator."
+msgstr "Siga el proceso de la solicitud y comuníquese con el colaborador."
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__message_follower_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__message_follower_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__message_follower_ids
+msgid "Followers"
+msgstr "Seguidoras"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__message_channel_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__message_channel_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Seguidoras"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__message_partner_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__message_partner_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Seguidores (Socios)"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_intervention_form
+msgid "Generate Work order"
+msgstr "Generar orden de trabajo"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_incident-view
+msgid "Generate quotation"
+msgstr "Generar cotización"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_answer_history__answer__bon
+msgid "Good"
+msgstr "bueno"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.ao_incident_search
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_interv_search
+msgid "Grouper par ..."
+msgstr "Enviar por email"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__priority__3
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_order__priority__3
+msgid "High"
+msgstr "Alto"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_intervention_type__id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_answer_history__id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist__id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_critical__id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_failure__id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_history__id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_piece__id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_question__id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_zone__id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_piece__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+msgid "INT#"
+msgstr "INT#"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__activity_exception_icon
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__activity_exception_icon
+msgid "Icon"
+msgstr "Icon"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_intervention__activity_exception_icon
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_order__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Decoración de excepción de actividad"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_checklist_history__message_needaction
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_checklist_history__message_unread
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_intervention__message_needaction
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_intervention__message_unread
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_order__message_needaction
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_order__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Si está marcado, los nuevos mensajes requieren su atención."
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_checklist_history__message_has_error
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_checklist_history__message_has_sms_error
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_intervention__message_has_error
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_intervention__message_has_sms_error
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_order__message_has_error
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_order__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Si está marcado, algunos mensajes tienen un error de entrega."
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.error_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.succes_page
+msgid "If you have an emergency, do not hesitate to contact us by phone:"
+msgstr "Si tiene una emergencia, no dude en contactarnos por teléfono:"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_equipment__image
+msgid "Image"
+msgstr "Imagen"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__kanban_state__normal
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_order__kanban_state__normal
+msgid "In Progress"
+msgstr "En progreso"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__state__process
+msgid "In process"
+msgstr "En progreso"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.ao_incident_search
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_incident-view
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_interv_search
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_intervention_form
+msgid "In progress"
+msgstr "En progreso"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_answer_history__answer__inapplicable
+msgid "Inapplicable"
+msgstr "Inaplicable"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_incident-view
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_incident_tree_view
+msgid "Incident"
+msgstr "Incidente"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_request__days_interval
+msgid "Interval (days)"
+msgstr "Intervalo"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_equipment__intervention_count
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_equipment__intervention_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_history__intervention_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_piece__piece_id_intrv
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__type_re__inter
+#: model:ir.ui.menu,name:sdc_maintenance.menu_open_view_intervention_list
+#: model:website.menu,name:sdc_maintenance.menu_sdc_intervention
+msgid "Intervention"
+msgstr "Intervención"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_page
+msgid "Intervention List"
+msgstr "Lista de mantenimiento correctivo"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "Intervention Request"
+msgstr "Solicitud de intervención"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_incident-view
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_intervention_form
+msgid "Intervention motif"
+msgstr "Motivo de intervención"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__observation
+msgid "Intervention report"
+msgstr "Informe de intervención"
+
+#. module: sdc_maintenance
+#: model:ir.actions.act_window,name:sdc_maintenance.open_view_intervention_new
+#: model:ir.model,name:sdc_maintenance.model_maintenance_intervention
+#: model:ir.ui.menu,name:sdc_maintenance.menu_open_view_intervention_new
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_intervention_tree_view
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_intervention_form
+#: model:website.menu,name:sdc_maintenance.menu_sdc_maintenance_request
+msgid "Intervention request"
+msgstr "Solicitud de intervención"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_interv_search
+msgid "Intervention research"
+msgstr "Investigación de intervención"
+
+#. module: sdc_maintenance
+#: model:ir.actions.act_window,name:sdc_maintenance.maintenance_action_intervention_type
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__type
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__type_id
+#: model:ir.ui.menu,name:sdc_maintenance.menu_maintenance_intervention_type
+msgid "Intervention type"
+msgstr "Tipo de intervención"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_request_view_graph
+msgid "Interventions"
+msgstr "Intervenciones"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__message_is_follower
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__message_is_follower
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__message_is_follower
+msgid "Is Follower"
+msgstr "Es seguidor"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__kanban_state
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__kanban_state
+msgid "Kanban State"
+msgstr "Estado de actividad"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_intervention_type____last_update
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_answer_history____last_update
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist____last_update
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history____last_update
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_critical____last_update
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_failure____last_update
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_history____last_update
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention____last_update
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order____last_update
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_piece____last_update
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_question____last_update
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_zone____last_update
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_piece____last_update
+msgid "Last Modified on"
+msgstr "Última modificación el"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_intervention_type__write_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_answer_history__write_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist__write_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__write_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_critical__write_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_failure__write_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_history__write_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__write_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__write_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_piece__write_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_question__write_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_zone__write_uid
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_piece__write_uid
+msgid "Last Updated by"
+msgstr "Última actualización por"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_intervention_type__write_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_answer_history__write_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist__write_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__write_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_critical__write_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_failure__write_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_history__write_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__write_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__write_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_piece__write_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_question__write_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_zone__write_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_piece__write_date
+msgid "Last Updated on"
+msgstr "Ultima actualización en"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_request__days_last_done
+msgid "Last maintenance"
+msgstr "Último mantenimiento"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__type_re__lot
+msgid "Lot"
+msgstr "Lote"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__priority__1
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_order__priority__1
+msgid "Low"
+msgstr "Baja"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__message_main_attachment_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__message_main_attachment_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Adjunto principal"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.res_config_settings_view_form_maintenance
+msgid "Maintenance"
+msgstr "Mantenimiento"
+
+#. module: sdc_maintenance
+#: model:ir.actions.act_window,name:sdc_maintenance.hr_equipment_request_action_cm
+msgid "Maintenance Corrective"
+msgstr "Mantenimiento correctivo"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_maintenance_equipment
+msgid "Maintenance Equipment"
+msgstr "Equipo"
+
+#. module: sdc_maintenance
+#: model:ir.actions.act_window,name:sdc_maintenance.hr_equipment_request_action_pm
+msgid "Maintenance Preventive"
+msgstr "Mantenimiento preventivo"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_maintenance_request
+msgid "Maintenance Request"
+msgstr "Peticion de mantenimiento"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__type_re__cm
+msgid "Maintenance corrective"
+msgstr "Mantenimiento correctivo"
+
+#. module: sdc_maintenance
+#: model:ir.actions.act_window,name:sdc_maintenance.maintenance_action_maintenance_checklist
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_checklist_maintenance_form
+msgid "Maintenance list"
+msgstr "Lista de mantenimiento correctivo"
+
+#. module: sdc_maintenance
+#: model:res.groups,name:sdc_maintenance.group_maintenance_manager
+msgid "Maintenance manager"
+msgstr "Gerente de Mantenimiento"
+
+#. module: sdc_maintenance
+#: model:ir.actions.report,name:sdc_maintenance.intervention_report
+msgid "Maintenance request"
+msgstr "Peticion de mantenimiento"
+
+#. module: sdc_maintenance
+#: code:addons/sdc_maintenance/models/maintenance.py:0
+#, python-format
+msgid "Maintenance service - Intervention N° : %s"
+msgstr "Servicio de mantenimiento - Intervención N °:% s"
+
+#. module: sdc_maintenance
+#: code:addons/sdc_maintenance/models/maintenance.py:0
+#, python-format
+msgid "Maintenance service - Work order N° : %s"
+msgstr "Servicio de mantenimiento - N ° de orden de trabajo:%s"
+
+#. module: sdc_maintenance
+#: code:addons/sdc_maintenance/models/maintenance.py:0
+#, python-format
+msgid "Maintenance service - maintenance N° : %s"
+msgstr "Servicio de mantenimiento - mantenimiento N °:% s"
+
+#. module: sdc_maintenance
+#: model:res.groups,name:sdc_maintenance.group_maintenance_user
+msgid "Maintenance technician"
+msgstr "Técnica de mantenimiento"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_request__recurrent
+msgid "Mark this option if PM is periodic"
+msgstr "Marque esta opción si PM es periódica"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_equipment__trademark
+msgid "Marque"
+msgstr "Marca"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_history__user_id
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "Member"
+msgstr "Miembro"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__message_has_error
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__message_has_error
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__message_has_error
+msgid "Message Delivery error"
+msgstr "Mensaje de entrega de error"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__message_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__message_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__message_ids
+msgid "Messages"
+msgstr "Mensajes"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__motif
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_request__motif
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.cm_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_request_inherit_from
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_page
+msgid "Motif"
+msgstr "Motivo"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_res_config_settings__multi_company
+msgid "Multi-company"
+msgstr "Multi-empresa"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_intervention_type__name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist__name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_critical__name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_piece__name
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "Name"
+msgstr "Nombre"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__state__draft
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.succes_page
+msgid "New request"
+msgstr "Nueva solicitud"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__activity_date_deadline
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Fecha límite de actividad siguiente"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__activity_summary
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__activity_summary
+msgid "Next Activity Summary"
+msgstr "Resumen de actividad siguiente"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__activity_type_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__activity_type_id
+msgid "Next Activity Type"
+msgstr "Siguiente tipo de actividad"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_page
+msgid "Next Maint."
+msgstr "Próximo mantenimiento"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_request__days_next_due
+msgid "Next maintenance"
+msgstr "Próximo mantenimiento"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__priority__2
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_order__priority__2
+msgid "Normal"
+msgstr "Normal"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_res_config_settings__module_mail
+msgid "Notifications"
+msgstr "Notificaciones"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__name
+msgid "Number"
+msgstr "Número"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__message_needaction_counter
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__message_needaction_counter
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Numero de acciones"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__message_has_error_counter
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__message_has_error_counter
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__message_has_error_counter
+msgid "Number of errors"
+msgstr "Numero de errores"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_checklist_history__message_needaction_counter
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_intervention__message_needaction_counter
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_order__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Número de mensajes que requieren una acción."
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_checklist_history__message_has_error_counter
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_intervention__message_has_error_counter
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_order__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Número de mensajes con error de entrega"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_checklist_history__message_unread_counter
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_intervention__message_unread_counter
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_order__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Número de mensajes no leídos"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_history__name
+msgid "Object"
+msgstr "Reclamar objeto"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_intervention_form
+msgid "Observation"
+msgstr "Observación"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_maintenance_order
+msgid "Order"
+msgstr "Orden"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+msgid "Out of Warranty:"
+msgstr "Fuera de garantía:"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "Out of warranty:"
+msgstr "Fuera de garantía:"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_equipment__pm_count
+#: model:website.menu,name:sdc_maintenance.menu_sdc_pm
+msgid "PM"
+msgstr "PM"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+msgid "PM#"
+msgstr "PM#"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.cm_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_page
+msgid "Partner"
+msgstr "Cliente"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "Partner:"
+msgstr "Cliente"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_checklist_maintenance_form
+msgid "Performed verifications"
+msgstr "Verificaciones realizadas"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_critcite_form
+msgid "Piece"
+msgstr "Pedazo"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_order__state__plan
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_incident-view
+msgid "Planned"
+msgstr "Planificada"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist__planned_date
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__date_planned
+msgid "Planned date"
+msgstr "Cita planeada"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__type_re__pm
+msgid "Preventive Maintenance"
+msgstr "Mantenimiento preventivo"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_page
+msgid "Preventive Maintenance List"
+msgstr "Lista de mantenimiento correctivo"
+
+#. module: sdc_maintenance
+#: model:ir.actions.report,name:sdc_maintenance.pm_report
+#: model:ir.ui.menu,name:sdc_maintenance.menu_m_request_form_cm
+msgid "Preventive maintenance"
+msgstr "Mantenimiento preventivo"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_request_inherit_from
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_report_page
+msgid "Preventive maintenance parameters"
+msgstr "Parámetros de mantenimiento preventivo."
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_page
+msgid "Previous Maint."
+msgstr "Mantenimiento previo"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__priority
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__priority
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_page
+msgid "Priority"
+msgstr "Prioridad"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "Priority:"
+msgstr "Prioridad:"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_product_template
+msgid "Product Template"
+msgstr "Producto"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_piece__qte
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "Quantity"
+msgstr "Cantidad"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_maintenance_question
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_question__name
+msgid "Question"
+msgstr "Pregunta"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist__questions_ids
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_chicklist_cm_form
+msgid "Questions"
+msgstr "Preguntas"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__devis_ok
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_order__state__invoice
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_incident-view
+msgid "Quotation"
+msgstr "Pregunta"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__devis_track
+msgid "Quotation number"
+msgstr "Número de cotización"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__sale_order_id
+msgid "Quotqtion"
+msgstr "Cotización"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_incident-view
+msgid "Rapport"
+msgstr "Reporte"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__kanban_state__done
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_order__kanban_state__done
+msgid "Ready for next stage"
+msgstr "Lista para la siguiente etapa"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__date_reception
+msgid "Receive date"
+msgstr "Fecha de recepción"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.ao_incident_search
+msgid "Recherche des ordre de service"
+msgstr "Buscar pedidos de servicio"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_request__recurrent
+msgid "Recurrent ?"
+msgstr "Recurrente?"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_zone__code
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_piece__ref_intern
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "Reference"
+msgstr "Referencia"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_request__days_left
+msgid "Remaining days"
+msgstr "Días restantes"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__description
+msgid "Report"
+msgstr "Reporte"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_intervention_view_kanban
+msgid "Requested by :"
+msgstr "Solicitado por :"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_work_order_view_kanban
+msgid "Requested by:"
+msgstr "Solicitado por:"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__type_re
+msgid "Resource type"
+msgstr "Tipo de criticidad"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__user_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__user_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__user_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_zone__manager_id
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.ao_incident_search
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_interv_search
+msgid "Responsible"
+msgstr "Responsable:"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_intervention_view_kanban
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_work_order_view_kanban
+msgid "Responsible :"
+msgstr "Responsable:"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__activity_user_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__activity_user_id
+msgid "Responsible User"
+msgstr "Responsable:"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__message_has_sms_error
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__message_has_sms_error
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Error de entrega de SMS"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_equipment__safety
+msgid "Security instructions"
+msgstr "Instrucciones de seguridad:"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_incident-view
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_intervention_form
+msgid "Send by email"
+msgstr "Enviar por email"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_answer_history__sequence
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist__sequence
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_question__sequence
+msgid "Sequence"
+msgstr "Secuencia"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.res_config_settings_view_form_maintenance
+msgid "Set maintenance for multi-company (e.g. intervention, MP, MC, WO)...."
+msgstr "Establecer mantenimiento para empresas múltiples (por ejemplo, intervención, MP, MC, WO) …"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.res_config_settings_view_form_maintenance
+msgid "Set maintenance notifications (e.g. intervention, MP, MC, WO)...."
+msgstr "Establecer notificaciones de mantenimiento (por ejemplo, intervención, MP, MC, WO) …"
+
+#. module: sdc_maintenance
+#: code:addons/sdc_maintenance/controllers/controllers.py:0
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.error_page
+#, python-format
+msgid "Some required fields are empty."
+msgstr "Algunos campos obligatorios están vacíos."
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__interv_id
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.ao_incident_search
+msgid "Source"
+msgstr "Fuente"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__product_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_piece__product_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_product__is_piece
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_template__is_piece
+msgid "Spare part"
+msgstr "Pieza de recambio"
+
+#. module: sdc_maintenance
+#: model:ir.actions.act_window,name:sdc_maintenance.product_template_action_all_spare_part
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_equipment__product_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__product_ids
+#: model:ir.ui.menu,name:sdc_maintenance.menu_equipement_pr
+msgid "Spare parts"
+msgstr "Piezas de repuesto"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "Spare parts list"
+msgstr "Lista de piezas de repuesto"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "Spare type"
+msgstr "Tipo de repuesto"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__state_machine__start
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_order__state_machine__start
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_request__state_machine__start
+msgid "Start"
+msgstr "Comienzo"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_equipment__startingdate
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__date_inter
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__date_service
+msgid "Start date"
+msgstr "Fecha de inicio"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_answer_history__answer
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.cm_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.pm_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_page
+msgid "State"
+msgstr "Estado del equipo"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__state_machine
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_request__state_machine
+msgid "State on demand"
+msgstr "Estado del equipo"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__state
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__state
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__state
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_request__state
+msgid "Status"
+msgstr "Estado del equipo"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_intervention__activity_state
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_order__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Estado basado en actividades\n"
+"Atrasado: la fecha de vencimiento ya pasó\n"
+"Hoy: la fecha de la actividad es hoy\n"
+"Planificado: Actividades futuras."
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__state_machine__stop
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_order__state_machine__stop
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_request__state_machine__stop
+msgid "Stop"
+msgstr "Detener"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "Submit <span class=\"fa fa-long-arrow-right\"/>"
+msgstr "Enviar <span class=“fa fa-long-arrow-right”/>"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_res_partner__supplier
+#: model:ir.model.fields,field_description:sdc_maintenance.field_res_users__supplier
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_omaint_res_partner_filter
+msgid "Supplier"
+msgstr "Proveedor"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_equipment__technique_file
+msgid "Technical file"
+msgstr "Archivo técnico"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__technician_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__technician_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_request__technician_user_id
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.ao_incident_search
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_interv_search
+msgid "Technician"
+msgstr "Técnica"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.succes_page
+msgid "Thanks!"
+msgstr "¡Gracias!"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_failure__name
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_piece__type_id
+msgid "Type"
+msgstr "Tipo"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_intervention_type_tree
+msgid "Type intervention"
+msgstr "Tipo de intervención"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_intervention__activity_exception_decoration
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_order__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Decoración de excepción de actividad."
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_equipment__warranty_func
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__warranty
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__warranty
+msgid "Under warranty"
+msgstr "Bajo garantía"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.equipment_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_report_page
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "Under warranty:"
+msgstr "Bajo garantía"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_request__meter
+msgid "Unit"
+msgstr "Unidad"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__message_unread
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__message_unread
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__message_unread
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_intervention_view_kanban
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_work_order_view_kanban
+msgid "Unread Messages"
+msgstr "Mensajes no leídos"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__message_unread_counter
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__message_unread_counter
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Contador de mensajes no leídos"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.maintenance_incident-view
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_checklist_maintenance_form
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_intervention_form
+msgid "Validate"
+msgstr "Validar"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__priority__0
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_order__priority__0
+msgid "Very low"
+msgstr "Muy bajo"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_equipment__ot_count
+#: model:website.menu,name:sdc_maintenance.menu_sdc_wo
+msgid "WO"
+msgstr "‘OT - %s’ %(object.name)"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_report_page
+msgid "WO#"
+msgstr "‘OT - %s’ %(object.name)"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.succes_page
+msgid "We will get back to you shortly."
+msgstr "Nos pondremos en contacto con usted en breve."
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__website_message_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__website_message_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__website_message_ids
+msgid "Website Messages"
+msgstr "Mensajes del sitio web"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_checklist_history__website_message_ids
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_intervention__website_message_ids
+#: model:ir.model.fields,help:sdc_maintenance.field_maintenance_order__website_message_ids
+msgid "Website communication history"
+msgstr "Historial de comunicación del sitio web"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_history__incident_id
+msgid "Word order"
+msgstr "Orden de las palabras"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_product_piece__piece_id_incid
+msgid "Work Order"
+msgstr "Orden de las palabras"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_page
+msgid "Work Order List"
+msgstr "Lista de orden de las palabras"
+
+#. module: sdc_maintenance
+#: model:ir.actions.act_window,name:sdc_maintenance.open_view_incident_new
+#: model:ir.actions.report,name:sdc_maintenance.wo_report
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__ot_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_equipment__ot_ids
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__bon_bool
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_intervention__state__worko
+#: model:ir.ui.menu,name:sdc_maintenance.menu_open_view_incident_new2
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_checklist_maintenance_form
+msgid "Work order"
+msgstr "Orden de las palabras"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__ot
+msgid "Work order Number"
+msgstr "Número de Orden de Trabajo"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields.selection,name:sdc_maintenance.selection__maintenance_answer_history__answer__worst
+msgid "Worst"
+msgstr "Peor"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.succes_page
+msgid "You can make a new maintenance request here.<br/>"
+msgstr "Puede hacer una nueva solicitud de mantenimiento aquí. <br/>"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.succes_page
+msgid "Your request has been sent successfully."
+msgstr "Su solicitud ha sido enviada con éxito."
+
+#. module: sdc_maintenance
+#: model:ir.actions.act_window,name:sdc_maintenance.maintenance_action_view_zone
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_checklist_history__zone_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_intervention__zone_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__zone_id
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_zone__name
+#: model:ir.ui.menu,name:sdc_maintenance.menu_maintenance_zone
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_chicklist_cm_form
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_intervention_type_form
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_line_form
+msgid "Zone"
+msgstr "Zona"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_line_tree
+msgid "Zone line"
+msgstr "Zona"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.request
+msgid "Zone:"
+msgstr "Zona"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_maintenance_checklist
+msgid "checklist"
+msgstr "Lista de verificación"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__cm_ok
+msgid "cm ok"
+msgstr "MC ok"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_maintenance_critical
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_critical_tree
+msgid "critical"
+msgstr "Crítico"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_failure_form
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.view_failure_tree
+msgid "failure"
+msgstr "Fracaso"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_maintenance_failure
+msgid "failure cause"
+msgstr "Causa de falla"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.ao_incident_search
+msgid "filtres"
+msgstr "Filtros"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__interv_ok
+msgid "interv ok"
+msgstr "interv ok"
+
+#. module: sdc_maintenance
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.intervention_request_view_pivot
+#: model_terms:ir.ui.view,arch_db:sdc_maintenance.wo_request_view_pivot
+msgid "intervention"
+msgstr "Intervención"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_intervention_type
+msgid "intervention type"
+msgstr "Tipo de intervención"
+
+#. module: sdc_maintenance
+#: model:ir.model.constraint,message:sdc_maintenance.constraint_maintenance_order_maintenance_order_model_uniq
+msgid "la Référence de l'ordere de mission doit être unique"
+msgstr "La referencia del señor de la misión es única"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_maintenance_piece
+msgid "maintenance piece"
+msgstr "Pieza de mantenimiento"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_maintenance_zone
+msgid "maintenance zone"
+msgstr "Zona de mantenimiento"
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_maintenance_history
+msgid "order follow-up history"
+msgstr ""
+
+#. module: sdc_maintenance
+#: model:ir.model,name:sdc_maintenance.model_product_piece
+msgid "piece de rechane"
+msgstr "Pieza de cambio"
+
+#. module: sdc_maintenance
+#: model:ir.model.fields,field_description:sdc_maintenance.field_maintenance_order__pm_ok
+msgid "pm ok"
+msgstr "pm ok"

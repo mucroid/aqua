@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- Sequences for maintenance -->
+        <record id="seq_maintenance_order" model="ir.sequence">
+            <field name="name">maintenance order</field>
+            <field name="code">maintenance.order</field>
+            <field name="prefix">WO%(year)s%(month)s</field>
+            <field name="padding">4</field>
+        </record>
+
+       <!-- Sequences for maintenance.request -->
+        <record id="seq_cmms_pm" model="ir.sequence">
+            <field name="name">maintenance.request</field>
+            <field name="code">maintenance.request</field>
+            <field name="prefix">MRQ%(year)s%(month)s</field>
+            <field name="padding">4</field>
+        </record> 
+        
+        <!-- Sequences for maintenance.intervention -->
+        <record id="seq_maintenance_intervention" model="ir.sequence">
+            <field name="name">maintenance intervention</field>
+            <field name="code">maintenance.intervention</field>
+            <field name="prefix">DI%(year)s%(month)s</field>
+            <field name="padding">4</field>
+        </record> 
+
+        <!-- Sequences for maintenance.checklist.history -->
+        <record id="seq_maintenance_checklist_history" model="ir.sequence">
+            <field name="name">maintenance.checklist.history</field>
+            <field name="code">maintenance.checklist.history</field>
+            <field name="prefix">MCL%(year)s%(month)s</field>
+            <field name="padding">4</field>
+        </record> 
+    </data>
+
+    <data noupdate="0">
+        
+        <!-- menu for website intervention page -->
+        <record id="menu_sdc_intervention" model="website.menu">
+            <field name="name">Intervention</field>
+            <field name="url">/intervention</field>
+            <field name="parent_id" ref="website.main_menu"/>
+            <field name="sequence" type="int">11</field>
+        </record> 
+
+
+        <record id="menu_sdc_pm" model="website.menu">
+            <field name="name">PM</field>
+            <field name="url">/pm</field>
+            <field name="parent_id" ref="website.main_menu"/>
+            <field name="sequence" type="int">12</field>
+        </record> 
+
+        <record id="menu_sdc_cm" model="website.menu">
+            <field name="name">CM</field>
+            <field name="url">/cm</field>
+            <field name="parent_id" ref="website.main_menu"/>
+            <field name="sequence" type="int">13</field>
+        </record> 
+ 
+
+        <record id="menu_sdc_wo" model="website.menu">
+            <field name="name">WO</field>
+            <field name="url">/wo</field>
+            <field name="parent_id" ref="website.main_menu"/>
+            <field name="sequence" type="int">14</field>
+        </record> 
+
+
+        <record id="menu_sdc_maintenance_request" model="website.menu">
+            <field name="name">Intervention request</field>
+            <field name="url">/intervention/request</field>
+            <field name="parent_id" ref="website.main_menu"/>
+            <field name="sequence" type="int">15</field>
+        </record>                             
+    </data>
+</odoo>

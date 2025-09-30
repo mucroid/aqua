@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+<data>
+<!--Custom report-->
+<template id="cm_report_page">
+    <t t-call="web.html_container">
+        <t t-foreach="docs" t-as="o">
+            <t t-call="web.external_layout">
+                <div class="page">
+                    <center style="font-size:22px">CM# <span t-field="o.name"/></center>
+                 <hr/>
+                  <br/>
+	                 <style>
+						.borderless td, .borderless th {
+						 border: none;
+								}
+					  </style>
+	        
+					<table class="table borderless">
+					  <tr>
+					    <td ><strong>Customer: </strong><span t-field="o.partner_id"/></td>
+					    <td ></td>
+					    <td ><strong>Equipment : </strong><span t-field="o.equipment_id"/></td>
+					 </tr>
+					  <tr>
+					  	<td ><strong>Category : </strong><span t-field="o.category_id"/></td>
+					  	<td ></td>
+					    <td ><strong>Equipment status : </strong><span t-field="o.state_machine"/></td>
+					 </tr>
+					  <tr>
+					  	<td ><strong>Priority : </strong><span t-field="o.priority"/></td>
+					  	<td ></td>
+					  	<td ><strong>Team : </strong><span t-field="o.maintenance_team_id"/></td>
+					  </tr>
+					  <tr>
+					  	<td ><strong>Date : </strong><span t-field="o.schedule_date"/></td>
+					  	<td ></td>
+					  	<td ><strong>Technician : </strong><span t-field="o.technician_user_id"/></td>
+					  </tr>
+					</table>
+				            
+			      
+				<div class="well">
+				<span t-field="o.motif"/>
+				</div>
+				</div>
+            </t>
+        </t>
+    </t>
+</template>
+</data>
+</odoo>

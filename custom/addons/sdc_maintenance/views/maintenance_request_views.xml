@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+
+    <record id="partner_form_view_inherited_omain_supplier" model="ir.ui.view">
+        <field name="name">res.partner.form.omaintenance.inherited</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="account.view_partner_property_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='property_supplier_payment_term_id']" position="before">
+                <field name="customer"/>
+                <field name="supplier"/>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="view_omaint_res_partner_filter" model="ir.ui.view">
+            <field name="name">res.partner.omaintenance</field>
+            <field name="model">res.partner</field>
+            <field name="inherit_id" ref="base.view_res_partner_filter"/>
+            <field name="arch" type="xml">
+                <xpath expr="//filter[@name='inactive']" position="before">
+<!--                   <filter name="is_customer" string="Customer" domain="[('is_customer', '=', True)]"/>-->
+<!--                    <filter name="is_supplier" string="Supplier" domain="[('is_supplier', '=', True)]"/>-->
+                        <filter name="is_customer" string="Customer" domain="[('customer_rank', '>', 0)]" />
+                        <filter name="is_supplier" string="Supplier" domain="[('supplier_rank', '>', 0)]" />
+
+
+                </xpath>
+            </field>
+    </record>
+
+    <record id="maintenance_request_inherit_filter" model="ir.ui.view">
+        <field name="name">maintenance.request.inherit.search</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_request_view_search"/>
+        <field name="arch" type="xml">
+            <xpath expr="//group/filter[last()]" position="after">
+                <filter name = "customer" string='Customer' domain="[]" context="{'group_by' : 'partner_id'}"/>
+                <filter name = "state" string='Equipment status' domain="[]" context="{'group_by' : 'state_machine'}"/>
+            </xpath>
+        </field>
+    </record>
+
+
+    <!-- Maintenance request from inherit-->
+
+    <record id="maintenance_request_inherit_from" model="ir.ui.view">
+        <field name="name">maintenance.request.form.inherit</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_request_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//button[@name='reset_equipment_request']" position="after">
+                <button name="mail_notif" string="Envoyer par email" type="object" class="oe_highlight" />
+            </xpath>
+            <xpath expr="//field[@name='priority']" position="after">
+                <field name="state_machine"/>
+                <field name="partner_id"/>
+            </xpath>
+            <xpath expr="//field[@name='maintenance_type']" position="after">
+                <field name="technician_user_id"/>
+            </xpath>
+            <xpath expr="//field[@name='description']" position="after">
+                   <separator string ="Preventive maintenance parameters" attrs="{'invisible':[('maintenance_type','=','corrective')]}"/>
+                   <group col="2" attrs="{'invisible':[('maintenance_type','=','corrective')]}" >
+	                    <group>
+	                        <field name="days_interval" />
+	                        <field name="days_last_done" />
+	                        <field name="days_next_due" />
+	                        <field name="recurrent" />
+	                    </group>
+	                    <group>
+	                        <field name="meter" />
+	                        <field name="days_warn_period" />
+	                        <field name="days_left" />
+	                        <field name="state" />
+	                    </group>
+                    </group>
+
+                    <field name="motif" placeholder="Motif"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Maintenance request kanban inherit-->
+    <record id="maintenance_request_inherit_kanban" model="ir.ui.view">
+        <field name="name">maintenance.request.inherit.kanban</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_request_view_kanban"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='equipment_id']" position="after">
+                <field name="technician_user_id"/>
+                <field name="partner_id"/>
+                <field name="days_last_done" />
+                <field name="days_next_due" />
+            </xpath>
+        </field>
+    </record>
+
+
+    <!-- Maintenance request tree inherit-->
+    <record id="maintenance_request_inherit_tree" model="ir.ui.view">
+        <field name="name">maintenance.request.tree.inherit</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_request_view_tree"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='user_id']" position="after">
+                <field name="technician_user_id"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Maintenance request graph inherit-->
+    <record id="maintenance_request_inherit_graph" model="ir.ui.view">
+        <field name="name">maintenance.request.graph.inherit</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_request_view_graph"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='user_id']" position="replace">
+                <field name="technician_user_id"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Maintenance request pivot inherit-->
+    <record id="maintenance_request_pivot_inherit" model="ir.ui.view">
+        <field name="name">maintenance.request.pivot.inherit</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_request_view_pivot"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='user_id']" position="replace">
+                <field name="technician_user_id"/>
+            </xpath>
+        </field>
+    </record>
+
+    <!-- Maintenance request calendar inherit-->
+    <record id="maintenance_request_pivot_inherit" model="ir.ui.view">
+        <field name="name">maintenance.request.calendar.inherit</field>
+        <field name="model">maintenance.request</field>
+        <field name="inherit_id" ref="maintenance.hr_equipment_view_calendar"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='user_id']" position="replace">
+                <field name="technician_user_id"/>
+            </xpath>
+        </field>
+    </record>
+    
+
+    <!-- equiment.request : MC actions-->
+    <record id="hr_equipment_request_action_cm" model="ir.actions.act_window">
+        <field name="name">Maintenance Corrective</field>
+        <field name="res_model">maintenance.request</field>
+        <field name="view_mode">kanban,tree,form,pivot,graph,calendar</field>
+        <field name="view_id" ref="maintenance.hr_equipment_request_view_kanban"/>
+        <field name="context">{'default_maintenance_type': 'corrective'}</field>
+        <field name="domain">[('maintenance_type','=','corrective')]</field>
+        <field name="help" type="html">
+            <p class="oe_view_nocontent_create">
+                Click to add a new maintenance request.
+            </p><p>
+                Follow the process of the request and communicate with the collaborator.
+            </p>
+        </field>
+    </record>
+
+
+    <record id="hr_equipment_request_action_pm" model="ir.actions.act_window">
+        <field name="name">Maintenance Preventive</field>
+        <field name="res_model">maintenance.request</field>
+        <field name="view_mode">kanban,tree,form,pivot,graph,calendar</field>
+        <field name="view_id" ref="maintenance.hr_equipment_request_view_kanban"/>
+        <field name="context">{'default_maintenance_type': 'preventive'}</field>
+        <field name="domain">[('maintenance_type','=','preventive')]</field>
+        <field name="help" type="html">
+            <p class="oe_view_nocontent_create">
+                Click to add a new maintenance request.
+            </p><p>
+                Follow the process of the request and communicate with the collaborator.
+            </p>
+        </field>
+    </record>
+    
+</odoo>

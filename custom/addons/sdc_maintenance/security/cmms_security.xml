@@ -1,0 +1,34 @@
+<?xml version="1.0" ?>
+<odoo>
+	<data>
+		<!-- This group is only allowed to deal with equipment registration and maintenance -->
+		<record id="group_maintenance_user" model="res.groups">
+			<field name="name">Maintenance Technician</field>
+			<field name="comment">The user will be able to manage equipments.</field>
+		</record>
+
+		<!-- Rules -->
+		<record id="intervention_request_rule_user" model="ir.rule">
+			<field name="name">Users are allowed to access their own intervention requests</field>
+			<field name="model_id" ref="model_maintenance_intervention"/>
+			<field name="domain_force">[('technician_id.id', '=', user.id)]</field>
+			<field name="groups" eval="[(4, ref('sdc_maintenance.group_maintenance_user'))]"/>
+		</record>
+
+		<!-- Rules -->
+		<record id="work_order_request_rule_user" model="ir.rule">
+			<field name="name">Users are allowed to access their own work order</field>
+			<field name="model_id" ref="model_maintenance_order"/>
+			<field name="domain_force">[('technician_id.id', '=', user.id)]</field>
+			<field name="groups" eval="[(4, ref('sdc_maintenance.group_maintenance_user'))]"/>
+		</record>
+
+		<!-- Rules -->
+		<record id="maintenance.equipment_request_rule_user" model="ir.rule">
+			<field name="name">Users are allowed to access their own maintenance requests</field>
+			<field name="model_id" ref="model_maintenance_request"/>
+			<field name="domain_force">[('technician_user_id.id', '=', user.id)]</field>
+			<field name="groups" eval="[(4, ref('sdc_maintenance.group_maintenance_user'))]"/>
+		</record>
+    </data>
+</odoo>

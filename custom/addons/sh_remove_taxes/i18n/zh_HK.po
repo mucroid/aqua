@@ -1,0 +1,164 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sh_remove_taxes
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2020-10-23 13:58+0000\n"
+"PO-Revision-Date: 2020-10-23 13:58+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sh_remove_taxes
+#: model:ir.model,name:sh_remove_taxes.model_res_company
+msgid "Companies"
+msgstr "公司"
+
+#. module: sh_remove_taxes
+#: model:ir.model,name:sh_remove_taxes.model_res_config_settings
+msgid "Config Settings"
+msgstr "配置设置"
+
+#. module: sh_remove_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_account_move__display_name
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_account_move_line__display_name
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_purchase_order__display_name
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_purchase_order_line__display_name
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_res_company__display_name
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_sale_order__display_name
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "显示名称"
+
+#. module: sh_remove_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_account_move__id
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_account_move_line__id
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_purchase_order__id
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_purchase_order_line__id
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_res_company__id
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_sale_order__id
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_sale_order_line__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sh_remove_taxes
+#: model:ir.model,name:sh_remove_taxes.model_account_move
+msgid "Journal Entry"
+msgstr "日记入学"
+
+#. module: sh_remove_taxes
+#: model:ir.model,name:sh_remove_taxes.model_account_move_line
+msgid "Journal Item"
+msgstr "期刊项目"
+
+#. module: sh_remove_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_account_move____last_update
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_account_move_line____last_update
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_purchase_order____last_update
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_purchase_order_line____last_update
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_res_company____last_update
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_res_config_settings____last_update
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_sale_order____last_update
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_sale_order_line____last_update
+msgid "Last Modified on"
+msgstr "最后修改了"
+
+#. module: sh_remove_taxes
+#: model:ir.model,name:sh_remove_taxes.model_purchase_order
+msgid "Purchase Order"
+msgstr "采购订单"
+
+#. module: sh_remove_taxes
+#: model:ir.model,name:sh_remove_taxes.model_purchase_order_line
+msgid "Purchase Order Line"
+msgstr "采购订单线"
+
+#. module: sh_remove_taxes
+#: model_terms:ir.ui.view,arch_db:sh_remove_taxes.sh_remove_taxes_invoice_bill_config_settings
+msgid "Remove Invoices Taxes"
+msgstr "删除发票税"
+
+#. module: sh_remove_taxes
+#: model_terms:ir.ui.view,arch_db:sh_remove_taxes.sh_remove_taxes_purchase_res_config_settings
+msgid "Remove Purchase Taxes"
+msgstr "删除购买税"
+
+#. module: sh_remove_taxes
+#: model_terms:ir.ui.view,arch_db:sh_remove_taxes.sh_remove_taxes_sales_res_config_settings
+msgid "Remove Sales Taxes"
+msgstr "删除销售税"
+
+#. module: sh_remove_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_purchase_order__replace_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_purchase_order_line__replace_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_sale_order__replace_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_sale_order_line__replace_taxes
+msgid "Remove Taxes"
+msgstr "去除税收"
+
+#. module: sh_remove_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_res_config_settings__replace_taxes_invoices
+msgid "Remove Taxes From Customer Invoice & Vendor Bills?"
+msgstr "从客户发票和供应商账单中删除税收？"
+
+#. module: sh_remove_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_res_company__replace_taxes_purchase
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_res_config_settings__replace_taxes_purchase
+msgid "Remove Taxes From Purchase Order?"
+msgstr "从采购订单中删除税收？"
+
+#. module: sh_remove_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_res_company__replace_taxes_sales
+msgid "Remove Taxes From Sales Order ?"
+msgstr "从销售订单中删除税收？"
+
+#. module: sh_remove_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_res_config_settings__replace_taxes_sales
+msgid "Remove Taxes From Sales Order?"
+msgstr "从销售订单中删除税收？"
+
+#. module: sh_remove_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_account_bank_statement_line__invoices_replace_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_account_move__invoices_replace_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_account_move_line__invoices_replace_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_account_payment__invoices_replace_taxes
+msgid "Remove Taxes Invoices/Bills"
+msgstr "删除税收发票/账单"
+
+#. module: sh_remove_taxes
+#: model:ir.model.fields,field_description:sh_remove_taxes.field_res_company__replace_taxes_invoices
+msgid "Remove Taxes from Customer Invoice & Vendor Bills?"
+msgstr "从客户发票和供应商账单中删除税收？"
+
+#. module: sh_remove_taxes
+#: model_terms:ir.ui.view,arch_db:sh_remove_taxes.sh_remove_taxes_invoice_bill_config_settings
+msgid "Remove taxes from customer invoice and vendor bills form and report"
+msgstr "从客户发票和供应商票据表格和报告中删除税收"
+
+#. module: sh_remove_taxes
+#: model_terms:ir.ui.view,arch_db:sh_remove_taxes.sh_remove_taxes_purchase_res_config_settings
+msgid "Remove taxes from purchase order form and report"
+msgstr "从采购订单表格和报告中删除税收"
+
+#. module: sh_remove_taxes
+#: model_terms:ir.ui.view,arch_db:sh_remove_taxes.sh_remove_taxes_sales_res_config_settings
+msgid "Remove taxes from sales order form and report"
+msgstr "从销售订单表格和报告中删除税收"
+
+#. module: sh_remove_taxes
+#: model:ir.model,name:sh_remove_taxes.model_sale_order
+msgid "Sales Order"
+msgstr "销售订单"
+
+#. module: sh_remove_taxes
+#: model:ir.model,name:sh_remove_taxes.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "销售订单线"

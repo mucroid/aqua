@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+	<!-- Purchase Order -->
+
+    <template id="sh_remove_taxes_in_reports_purchase_order_report" inherit_id="purchase.report_purchaseorder_document">
+        <!--		Table Header -->
+        <xpath expr="//table[hasclass('o_main_table')]/thead/tr//th[2]" position="attributes">
+            <attribute name="t-if">not o.replace_taxes</attribute>
+        </xpath>
+
+        <!--Table Data -->
+        <xpath expr="//table[hasclass('o_main_table')]/tbody//tr//td[2]" position="attributes">
+            <attribute name="t-if">not line.replace_taxes</attribute>
+        </xpath>
+
+        <!--Tax Total -->
+        <xpath expr="//div[hasclass('row')][2]" position="attributes">
+            <attribute name="class" add="d-none" separator=" "/>
+        </xpath>
+
+        <xpath expr="//table" position="after">
+            <div id="total" class="row justify-content-end">
+                <div class="col-4">
+                    <table class="table table-sm">
+                        <t t-set="tax_totals" t-value="o.tax_totals"/>
+                        <t t-if = "not o.replace_taxes">
+                            <t t-call="account.document_tax_totals"/>
+                        </t>
+                        <t t-else = "">
+                            <t t-call="sh_remove_taxes.sh_document_tax_totals"/>
+                        </t>
+                    </table>
+                </div>
+            </div>
+        </xpath>
+
+    </template>
+</odoo>

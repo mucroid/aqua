@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+<data>
+<!--Custom report-->
+<template id="equipment_report_page">
+    <t t-call="web.html_container">
+        <t t-foreach="docs" t-as="o">
+            <t t-call="web.external_layout">
+                <div class="page">
+                    <center style="font-size:22px">EQUIP# <span t-field="o.name"/></center>
+                 <hr/>
+                  <br/>
+
+	                 <style>
+						.borderless td, .borderless th {
+						 border: none;
+								}
+					  </style>
+	        
+					<table class="table borderless">
+					  <tr>
+					    <td ><strong>Category: </strong><span t-field="o.category_id"/></td>
+					    <td ></td>
+					    <td ><strong>Team : </strong><span t-field="o.maintenance_team_id"/></td>
+					 </tr>
+					  <tr>
+					  	<td ><strong>Responsible : </strong><span t-field="o.owner_user_id"/></td>
+					  	<td ></td>
+					    <td ><strong>Technician : </strong><span t-field="o.technician_user_id"/></td>
+					 </tr>
+					  <tr>
+					  	<td ><strong>Start date : </strong><span t-field="o.startingdate"/></td>
+					  	<td ></td>
+					  	<td ><strong>Warranty deadline : </strong><span t-field="o.deadlinegar"/></td>
+					  </tr>
+					  <tr>
+					  	<td ><strong>Brand : </strong><span t-field="o.trademark"/></td>
+					  	<td ></td>
+					  	<td ><strong>Model : </strong><span t-field="o.model"/></td>
+					  </tr>
+					</table>
+				
+                
+                <table class="table table-bordered">
+				  <tr>
+				    <td >Under warranty: <t t-if="o.warranty_func"><input type="checkbox" checked="True"/></t></td>
+				    <td >Out of Warranty: <t t-if="not o.warranty_func"><input type="checkbox" checked="True"/></t></td>
+				 </tr>
+				</table>
+					
+				<br/>
+					<strong>Description: </strong>
+					<div class="well">
+					  <span t-field="o.note"/>
+					</div>
+					<strong>Security instruction: </strong>
+					<div class="well">
+					  <span t-field="o.safety"/>
+					</div>
+
+					<br/>
+					  <p><h2>Spare parts list</h2></p>
+                       <!-- table -->
+                       <table class="table table-condensed">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Reference</th>
+                                    <th>Quantity</th>
+                                    <th>Spare type </th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr t-foreach="o.product_ids" t-as="l">
+                                    <td><span t-field="l.product_id"/></td>
+                                    <td><span t-field="l.ref_intern"/></td>
+                                    <td><span t-field="l.qte"/></td>
+                                    <td><span t-field="l.type_id"/></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                     </div>
+            </t>
+        </t>
+    </t>
+</template>
+</data>
+</odoo>

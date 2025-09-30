@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="sh_remove_taxes_sale_order_form_view_inherit" model="ir.ui.view">
+        <field name="name">Sale Order Remove Taxes Form</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form" />
+        <field name="arch" type="xml">
+            <field name="partner_id" position="after">
+                <field name="replace_taxes" invisible="1" />
+            </field>
+
+            <xpath expr="//notebook//page//field//tree" position="inside">
+                <field name="replace_taxes" invisible="1" />
+            </xpath>
+
+            <xpath expr="//notebook//page//field//form" position="inside">
+                <field name="replace_taxes" invisible="1" />
+            </xpath>
+
+            <xpath expr="//notebook//page//field//tree//field[@name='tax_id']" position="attributes">
+                <attribute name="attrs">{'column_invisible': [('parent.replace_taxes', '=', True)],'readonly': [('qty_invoiced', '&gt;', 0)] }</attribute>
+            </xpath>
+
+            <xpath expr="//notebook//page[@name='order_lines']//group[@name='sale_total']//field" position="attributes">
+                <attribute name="attrs">{'invisible': [('replace_taxes', '=', True)]}</attribute>
+            </xpath>
+            
+            <xpath expr="//notebook//page[@name='order_lines']//group[@name='sale_total']" position="inside">
+                <field name='amount_untaxed' attrs="{'invisible': [('replace_taxes', '=', False)]}"/>
+                <field name='amount_total' attrs="{'invisible': [('replace_taxes', '=', False)]}"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

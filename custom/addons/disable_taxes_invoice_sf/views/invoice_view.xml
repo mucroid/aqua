@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="inv_order_tax_form_view" model="ir.ui.view">
+        <field name="name">inv.order.tax.form.inhrt</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='partner_bank_id']" position ='after'>
+                <field name="is_hide_tax"/>
+            </xpath>
+            <xpath expr="//form/sheet/notebook/page/field[@name='invoice_line_ids']/tree/field[@name='tax_ids']" position="attributes">
+                <attribute name="attrs">{'column_invisible':[('parent.is_hide_tax', '=', True)]}</attribute> 
+            </xpath>
+            <xpath expr="//field[@name='tax_totals']" position ='attributes'>
+                <attribute name="attrs">{'invisible':[('is_hide_tax', '=', True)]}</attribute>
+            </xpath>
+            <xpath expr="//field[@name='tax_totals']" position="after">
+                <field name="amount_untaxed" attrs="{'invisible': [('is_hide_tax','=',False)]}"/>
+                <field name="amount_total" attrs="{'invisible': [('is_hide_tax','=',False)]}"/>
+            </xpath>
+        </field>        
+    </record>
+
+    <template id="report_invoice_document_inherit_taxes" inherit_id="account.report_invoice_document">
+
+        
+        <xpath expr="//span[@id='line_tax_ids']" position="attributes">
+            <attribute name="t-if">o.is_hide_tax == False</attribute>
+        </xpath>
+
+
+        <xpath expr="//th[@name='th_taxes']" position="attributes">
+            <attribute name="t-if">o.is_hide_tax == False</attribute>
+        </xpath>
+
+    </template>
+
+    <template id="report_doc_tax_totals_inh" inherit_id="account.document_tax_totals">
+        <xpath expr="//t/t[2]" position="attributes">
+            <attribute name="t-if">o.is_hide_tax == False</attribute>
+        </xpath>
+    </template>
+
+</odoo>
